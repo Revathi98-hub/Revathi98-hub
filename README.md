@@ -13,7 +13,7 @@ Building practical applications by combining web technologies and intelligent AI
 
 ---
 
-### 👩‍💻 About Me
+## 👩‍💻 About Me
 
 - 🎓 B.Tech CSE – Artificial Intelligence student.
 - 💻 Interested in Full Stack Development and AI/ML.
@@ -25,61 +25,48 @@ Building practical applications by combining web technologies and intelligent AI
 
 ---
 
-### 🛠️ Tech Stack
+## 🌐 Socials
 
-**Programming Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Frontend & Backend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**AI / ML & Generative AI**
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
-
-**Databases & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<p align="center">
+  <a href="https://www.linkedin.com/in/rajana-revathi-devi-8a9a082b6/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Revathi98-hub">
+    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:rajanarevathidevi2006@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-### 🚀 Featured Projects
+## 🛠️ Languages & Tools
 
-**1. AI-Powered Competitor Intelligence System**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,nodejs,react,express,fastapi,mysql,mongodb,git,github,vscode,postman&perline=8" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. AI-Powered Competitor Intelligence System
 
 - E-commerce competitor monitoring and price analysis.
 - ML-based price forecasting and AI-driven insights.
 
-**2. AI Resume Enhancement Platform**
+### 2. AI Resume Enhancement Platform
 
 - AI-powered resume analysis and improvement assistance.
 
-**3. Fake News Detection**
+### 3. Fake News Detection
 
 - Machine learning-based fake news classification.
 
 ---
 
-### 💼 Experience
+## 💼 Experience
 
 - Full Stack Developer Intern – L-VelUp Edulab
 - Agentic AI Intern – Innomatics Research Labs
@@ -88,7 +75,7 @@ Building practical applications by combining web technologies and intelligent AI
 
 ---
 
-### 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -96,23 +83,9 @@ Building practical applications by combining web technologies and intelligent AI
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Revathi98-hub&layout=compact&theme=tokyonight&hide_border=true" />
 
+<br/>
+
 <img width="70%" src="https://streak-stats.demolab.com?user=Revathi98-hub&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-### 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/rajana-revathi-devi-8a9a082b6/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="https://github.com/Revathi98-hub">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
 
 </div>
 
